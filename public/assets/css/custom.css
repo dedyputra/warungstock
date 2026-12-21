@@ -1,0 +1,110 @@
+/* =========================================
+   WarungStock - Custom CSS
+   Ubah warna dan sudut cukup di :root
+   ========================================= */
+:root {
+    --ws-navy: #1a2035;
+    --ws-blue: #1572e8;
+    --ws-bg: #f5f7fd;
+    --ws-danger: #d9363e;
+    --ws-radius: 12px;
+}
+
+.auth {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    min-height: 100vh;
+}
+
+.auth-preview {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+    padding: 3rem 10%;
+    background: var(--ws-blue);
+    color: #fff;
+}
+.auth-preview h1 {
+    color: #fff;
+    font-weight: 700;
+    font-size: 2.5rem;
+    line-height: 1.2;
+    margin: 0;
+}
+.auth-logo {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+.preview-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+.preview-card {
+    background: #fff;
+    color: var(--ws-navy);
+    border-radius: var(--ws-radius);
+    padding: 1rem 1.25rem;
+    box-shadow: 0 12px 28px rgba(26, 32, 53, 0.18);
+}
+.preview-card strong {
+    display: block;
+    font-size: 1.75rem;
+}
+.preview-card.danger strong {
+    color: var(--ws-danger);
+}
+.preview-bars {
+    display: flex;
+    align-items: flex-end;
+    gap: 0.6rem;
+    height: 110px;
+    margin-top: 0.75rem;
+}
+.preview-bars i {
+    flex: 1;
+    background: var(--ws-blue);
+    border-radius: 6px 6px 0 0;
+}
+
+.auth-form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    background: var(--ws-bg);
+}
+.auth-box {
+    width: 100%;
+    max-width: 400px;
+    background: #fff;
+    padding: 2.5rem;
+    border-radius: 18px;
+    box-shadow: 0 18px 45px rgba(26, 32, 53, 0.1);
+}
+.auth-box h2 {
+    color: var(--ws-navy);
+    font-weight: 700;
+}
+.auth-box .form-control {
+    padding: 0.8rem 1rem;
+    border-radius: var(--ws-radius);
+}
+.auth-box .btn-primary {
+    padding: 0.8rem;
+    border-radius: var(--ws-radius);
+    font-weight: 600;
+    background: var(--ws-navy) !important;
+    border-color: var(--ws-navy) !important;
+}
+
+@media (max-width: 850px) {
+    .auth {
+        grid-template-columns: 1fr;
+    }
+    .auth-preview {
+        display: none;
+    }
+}
