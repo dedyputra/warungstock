@@ -3,6 +3,7 @@
 
 <head>
     @include('layouts.partials.head')
+    <link rel="stylesheet" href="{{ asset('assets/css/custom.css') }}">
     @stack('styles')
 </head>
 
