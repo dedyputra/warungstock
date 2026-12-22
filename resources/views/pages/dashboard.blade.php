@@ -4,9 +4,9 @@
 
 @section('content')
     <div class="d-flex align-items-left align-items-md-center flex-column flex-md-row pt-2 pb-4">
-        <div>
-            <h3 class="fw-bold mb-3">Dashboard</h3>
-            <h6 class="op-7 mb-2">Ringkasan stok dan penjualan warung</h6>
+        <div class="pt-2 pb-4">
+            <h3 class="fw-bold mb-2">{{ $warung?->nama ?? 'Dashboard' }}</h3>
+            <h6 class="op-7 mb-0">Halo, {{ auth()->user()->name }} ({{ ucfirst(auth()->user()->role) }})</h6>
         </div>
         <div class="ms-md-auto py-2 py-md-0">
             <a href="{{ url('/ingredients/create') }}" class="btn btn-label-info btn-round me-2">Tambah Bahan</a>
